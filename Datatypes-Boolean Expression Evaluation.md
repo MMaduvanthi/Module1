@@ -34,3 +34,4 @@ c: 2
 d: 9
 ```
 ## Result
+The Python program successfully evaluates boolean and arithmetic expressions involving True and False (where True behaves as 1 and False behaves as 0 in numeric contexts) and prints the corresponding outputs.
