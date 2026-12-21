@@ -15,11 +15,15 @@ To write a Python program to check whether the given number is **even** or **odd
 a = int(input("Enter a number: "))
 
 if a % 2 == 0:
+
     print("EVEN")
+
 else:
+
     print("ODD")
 ## Output
 Enter a number: 4
+
 EVEN
 ## Result
 The Python program successfully checks whether an integer a is even or odd using the modulo operator (%) and an if...else conditional statement.
